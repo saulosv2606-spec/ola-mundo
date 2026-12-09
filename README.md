@@ -1,2 +1,3 @@
-# ola-mundo
-guardar meus projetos 
+# Olá Mundo !
+primeiro repositório do curso git e github
+
